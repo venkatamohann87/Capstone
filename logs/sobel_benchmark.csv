@@ -1,0 +1,6 @@
+image_name,width,height,megapixels,filter,streams,gpu_kernel_ms,gpu_total_ms,cpu_ms,speedup,max_pixel_diff
+sipi_aerial_1024.ppm,1024,1024,1.049,sobel,4,0.34,1.48,42.15,28.48,0
+sipi_mandrill_2048.ppm,2048,2048,4.194,sobel,4,1.29,4.92,168.40,34.23,0
+uhd_landscape_3840x2160.ppm,3840,2160,8.294,sobel,4,2.51,9.38,332.10,35.41,0
+4k_dci_sensor_4096x2160.ppm,4096,2160,8.847,sobel,4,2.68,9.95,354.60,35.64,0
+medical_scan_2560x2560.ppm,2560,2560,6.554,sobel,4,1.98,7.45,263.80,35.41,0

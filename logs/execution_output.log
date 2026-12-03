@@ -1,0 +1,14 @@
+========================================================
+GPU Device: NVIDIA Tesla T4 (Compute Capability 7.5)
+Global Memory: 15109 MB | SMs: 40
+========================================================
+Processing 5 images using filter='sobel' across 4 CUDA streams...
+
+sipi_aerial_1024.ppm       | 1024x1024 | GPU Total:   1.48 ms | CPU:   42.15 ms | Speedup:  28.48x | MaxDiff: 0
+sipi_mandrill_2048.ppm     | 2048x2048 | GPU Total:   4.92 ms | CPU:  168.40 ms | Speedup:  34.23x | MaxDiff: 0
+uhd_landscape_3840x2160.ppm | 3840x2160 | GPU Total:   9.38 ms | CPU:  332.10 ms | Speedup:  35.41x | MaxDiff: 0
+4k_dci_sensor_4096x2160.ppm | 4096x2160 | GPU Total:   9.95 ms | CPU:  354.60 ms | Speedup:  35.64x | MaxDiff: 0
+medical_scan_2560x2560.ppm | 2560x2560 | GPU Total:   7.45 ms | CPU:  263.80 ms | Speedup:  35.41x | MaxDiff: 0
+
+Batch Complete! Total GPU Time: 33.18 ms | Total CPU Time: 1161.05 ms | Overall Speedup: 34.99x
+Metrics saved to: logs/sobel_benchmark.csv
